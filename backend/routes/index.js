@@ -1,0 +1,13 @@
+const router = require('express').Router();
+router.use('/auth', require('./auth'));
+router.use('/products', require('./products'));
+router.use('/cart', require('./cart'));
+router.use('/orders', require('./orders'));
+router.use('/bookings', require('./bookings'));
+router.use('/payments', require('./payments'));
+router.use('/reviews', require('./reviews'));
+router.use('/wishlist', require('./wishlist'));
+router.use('/admin', require('./admin'));
+router.use('/seller', require('./seller'));
+router.use('/public', require('./public'));
+module.exports = router;

@@ -1,0 +1,10 @@
+const router = require('express').Router();
+const ctrl = require('../controllers/productController');
+const { authenticate, isSeller } = require('../middleware/auth');
+router.get('/', ctrl.getAll);
+router.get('/categories', ctrl.getCategories);
+router.get('/:id', ctrl.getById);
+router.post('/', authenticate, isSeller, ctrl.create);
+router.put('/:id', authenticate, isSeller, ctrl.update);
+router.delete('/:id', authenticate, isSeller, ctrl.delete);
+module.exports = router;

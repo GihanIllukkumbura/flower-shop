@@ -1,0 +1,11 @@
+{
+  "name": "flowershop-seller",
+  "version": "1.0.0",
+  "description": "Flower Shop Seller Dashboard",
+  "scripts": {
+    "start": "npx serve -s . -p 3001"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

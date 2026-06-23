@@ -1,0 +1,11 @@
+{
+  "name": "flowershop-admin",
+  "version": "1.0.0",
+  "description": "Flower Shop Admin Panel",
+  "scripts": {
+    "start": "npx serve -s . -p 3002"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

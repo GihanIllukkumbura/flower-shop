@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — BookMYBloom</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="../index.html" class="site-logo">
+      <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Logo">
+      BookMYBloom
+    </a>
+    <button id="nav-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="booking.html">Consultation</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="cart.html" class="nav-icon">🛒<span class="cart-count">0</span></a>
+      <div class="account-dropdown">
+        <a href="#" class="nav-icon dropdown-toggle">👤</a>
+        <div class="account-menu"><a href="signin.html">Sign In</a><a href="register.html">Create Account</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container"><h1>Your Cart</h1><p>Review your selected flowers</p></div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cart-layout">
+      <div>
+        <div id="cart-items"></div>
+        <div id="cart-empty" class="empty-state" style="display:none">
+          <div class="empty-state-icon">🛒</div>
+          <h3>Your cart is empty</h3>
+          <p>Browse our collection and add some beautiful flowers!</p>
+          <a href="products.html" class="btn btn-primary" style="margin-top:1rem">Shop Now</a>
+        </div>
+      </div>
+      <div class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="cart-summary-row"><span>Subtotal</span><span id="cart-subtotal">LKR 0</span></div>
+        <div class="cart-summary-row"><span>Delivery</span><span id="cart-delivery">LKR 750</span></div>
+        <div class="cart-summary-total"><span>Total</span><span id="cart-total">LKR 0</span></div>
+        <a href="checkout.html" class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container"><div class="footer-bottom"><p>&copy; 2026 BookMYBloom</p></div></div>
+</footer>
+
+<script src="../js/utils.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/router.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>

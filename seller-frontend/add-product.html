@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product — Seller Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">🌸 Seller Portal</div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">📊 Dashboard</a>
+      <a href="products.html" class="active">🌿 Products</a>
+      <a href="orders.html">📦 Orders</a>
+      <a href="profile.html">👤 Profile</a>
+      <a href="#" id="logout-btn">🚪 Logout</a>
+    </nav>
+  </aside>
+  <main class="main-content">
+    <div class="top-bar"><h1>Add Product</h1></div>
+    <div class="card" style="max-width:700px">
+      <form id="product-form">
+        <div class="form-group"><label>Product Name *</label><input type="text" name="name" required placeholder="Rose Bouquet"></div>
+        <div class="form-group"><label>Description</label><textarea name="description" rows="3" placeholder="Describe your product..."></textarea></div>
+        <div class="form-row">
+          <div class="form-group"><label>Category *</label>
+            <select name="category" required>
+              <option value="">Select category</option>
+              <option value="wedding">Wedding</option>
+              <option value="birthday">Birthday</option>
+              <option value="anniversary">Anniversary</option>
+              <option value="sympathy">Sympathy</option>
+              <option value="love">Love</option>
+              <option value="graduation">Graduation</option>
+              <option value="corporate">Corporate</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Occasion</label><input type="text" name="occasion" placeholder="e.g., Valentine's Day"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Price (LKR) *</label><input type="number" name="price" required min="0" step="0.01" placeholder="5000"></div>
+          <div class="form-group"><label>Discount Price (LKR)</label><input type="number" name="discount_price" min="0" step="0.01" placeholder="Optional"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Stock Quantity</label><input type="number" name="stock_quantity" min="0" value="0"></div>
+          <div class="form-group"><label>Image URL</label><input type="url" name="image_url" placeholder="https://..."></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Create Product</button>
+      </form>
+    </div>
+  </main>
+</div>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+<script>document.getElementById('logout-btn')?.addEventListener('click', (e) => { e.preventDefault(); SellerAuth.logout(); window.location.href = 'index.html'; });</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "flowershop-customer",
+  "version": "1.0.0",
+  "description": "Flower Shop Customer Frontend",
+  "scripts": {
+    "start": "npx serve -s . -p 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
